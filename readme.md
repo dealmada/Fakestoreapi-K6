@@ -1,5 +1,5 @@
 ------------------------------------------------------
-| 
+FAKESTOREAPI-K6
 ------------------------------------------------------
 
 1. Prerequisitos:
@@ -10,6 +10,6 @@ Maquina local con el sistema operativo Windows 10
 
 2. Instrucciones para ejecutar los test
 	- Abrir consola cmd
-	- Dirigirse a la carpeta K6Test
+	- Dirigirse a la carpeta del proyecto
 	- Ejecutar comando: k6 run script.js
 
