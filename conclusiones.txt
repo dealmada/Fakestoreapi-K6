@@ -1,0 +1,2 @@
+Me gustó trabajar con K6, conozco un poco de jmeter pero no había codificado desde un script.
+Sé que es una parte básica y que hay mucho más por conocer de la herramienta
